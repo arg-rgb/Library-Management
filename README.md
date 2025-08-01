@@ -280,29 +280,6 @@ gcc -std=c99 -o library_system main.c
 - **Linux**: Install build-essential package if missing
 - **macOS**: Install Xcode command line tools
 
-## 🤝 Contributing
-
-### Development Setup
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-feature`)
-3. Make your changes
-4. Test thoroughly
-5. Commit your changes (`git commit -am 'Add new feature'`)
-6. Push to the branch (`git push origin feature/new-feature`)
-7. Create a Pull Request
-
-### Coding Standards
-- Follow C99 standard
-- Use meaningful variable names
-- Add comments for complex logic
-- Maintain consistent indentation (4 spaces)
-- Include error handling for all operations
-
-### Pull Request Guidelines
-- Ensure code compiles without warnings
-- Test on multiple platforms if possible
-- Update documentation for new features
-- Include test cases for new functionality
 
 ## 📄 Technical Details
 
@@ -326,21 +303,6 @@ gcc -std=c99 -o library_system main.c
 - Maximum string length of 30 characters
 - No data backup mechanisms
 
-## 📚 Learning Resources
-
-### C Programming
-- [The C Programming Language](https://en.wikipedia.org/wiki/The_C_Programming_Language) by Kernighan & Ritchie
-- [C Programming Tutorial](https://www.tutorialspoint.com/cprogramming/)
-- [GeeksforGeeks C Programming](https://www.geeksforgeeks.org/c-programming-language/)
-
-### Data Structures
-- [Linked Lists in C](https://www.geeksforgeeks.org/linked-list-set-1-introduction/)
-- [Data Structures and Algorithms](https://www.coursera.org/specializations/data-structures-algorithms)
-
-### Memory Management
-- [Dynamic Memory Allocation in C](https://www.geeksforgeeks.org/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/)
-- [Memory Management Best Practices](https://stackoverflow.com/questions/24891/c-memory-management)
-
 ## 🏆 Project Status
 
 **Current Version**: 1.0  
@@ -353,11 +315,6 @@ gcc -std=c99 -o library_system main.c
 - **v0.9**: Beta version with memory management
 - **v0.5**: Alpha version with core functionality
 
-## 🔗 Related Projects
-
-- [Advanced Library Management in C++](https://github.com/example/advanced-library-cpp)
-- [Library System with Database](https://github.com/example/library-db-system)
-- [GUI Library Manager](https://github.com/example/gui-library-manager)
 
 ## 💡 Tips for Developers
 
@@ -384,4 +341,9 @@ gcc -std=c99 -o library_system main.c
 
 **Note**: This is a educational project designed to demonstrate fundamental concepts in C programming, data structures, and software development. It serves as an excellent starting point for learning systems programming and can be extended with advanced features as needed.
 
-For questions, suggestions, or contributions, please feel free to open an issue or submit a pull request!
+For questions, suggestions, or contributions, please contact -
+**Author** : Argha Ghosh. <br>
+**Email** : tojog75@gmail.com
+
+**Last updated: July 31, 2025 For questions or support, please open an issue in the repository or contact [tojog75@gmail.com].**
+
