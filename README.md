@@ -167,17 +167,6 @@ Enter your choice:
 - Select option `4` to safely exit
 - All allocated memory will be automatically freed
 
-## 🔧 Code Structure
-
-### File Organization
-```
-library-management-system/
-├── main.c                 # Main program file
-├── README.md             # This documentation
-├── .gitignore           # Git ignore file
-└── screenshots/         # Application screenshots (optional)
-```
-
 ### Key Code Sections
 
 #### Memory Management
